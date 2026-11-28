@@ -87,7 +87,7 @@ WSGI_APPLICATION = 'vapor.wsgi.application'
 
 DATABASES = {
     'default': dj_database_url.config(
-        default='postgresql://vapor_np2l_user:LGHXZQom2Ic27Ngq6mGxxAb5Pzkp4sGE@dpg-dc5dt7ec6qcc738nkgqg-a.virginia-postgres.render.com/vapor_np2l',
+        default='postgresql://postgres:postgres@localhost:5432/vapor_np2l',
         conn_max_age=600
     )
 }
