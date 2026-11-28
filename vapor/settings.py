@@ -86,10 +86,12 @@ WSGI_APPLICATION = 'vapor.wsgi.application'
 #}
 
 DATABASES = {
-    'default': dj_database_url.config(
-        default='postgresql://postgres:postgres@localhost:5432/vapor_np2l',
-        conn_max_age=600
-    )
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'BASE_DIR / db.sqlite3',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
 }
 
 # Password validation
